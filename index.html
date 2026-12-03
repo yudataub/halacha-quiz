@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/quiz-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/quiz-180.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>חידוני הלכה</title>
+<meta name="description" content="חידוני הלכה לכיתות ג׳–ו׳ מיתוך פניני הלכה, בשלוש רמות, עם נקודות ולוח מובילים.">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b2340;--soft:#6b6385;--bg:#fff8f0}
+*{box-sizing:border-box}
+body{margin:0;font-family:Rubik,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+.top{background:linear-gradient(120deg,#ff9a3c,#ff5e7e 55%,#7b5cff);color:#fff;text-align:center;padding:26px 16px;border-radius:0 0 28px 28px}
+.top h1{margin:0;font-size:2.1em}
+.wrap{max-width:820px;margin:0 auto;padding:18px 16px 40px}
+.qc{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:#fff;border-radius:18px;padding:14px 16px;margin:12px 0;
+  box-shadow:0 4px 16px rgba(60,40,120,.10);border-right:8px solid var(--a);transition:transform .15s}
+.qc:hover{transform:translateY(-3px)}
+.qc b{flex:none;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5em;color:#fff;
+  background:linear-gradient(140deg,var(--a),var(--b))}
+.qc span{flex:1;display:flex;flex-direction:column}
+.qc strong{font-size:1.25em}
+.qc small{color:var(--soft)}
+.qc em{font-style:normal;font-weight:800;color:#1d6b30}
+.how{background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 4px 16px rgba(60,40,120,.08)}
+.pts{text-align:center;font-weight:700;font-size:1.1em;margin:10px 0}
+.pts a{color:#7b5cff;text-decoration:underline}
+.find{background:#fff;border-radius:18px;padding:14px 16px;margin:14px 0;box-shadow:0 4px 16px rgba(60,40,120,.12);border:2px solid #e4dcff}
+.find label{display:block;font-weight:800;margin-bottom:6px}
+.find input{width:100%;font:inherit;font-size:1.1em;padding:10px 14px;border:2px solid #cfc3ff;border-radius:14px;outline:none}
+.find input:focus{border-color:#7b5cff}
+.find .hint{color:var(--soft);font-size:.9em}
+#res .qc small.hit{color:#7b5cff;font-weight:500}
+#res .none{text-align:center;color:var(--soft);padding:8px}
+#res h3{margin:14px 0 0;font-size:1.05em;color:var(--soft)}
+mark{background:#fff1a8;color:inherit;border-radius:4px;padding:0 2px}
+.kol-toda-sign{margin:26px 0 0;padding:16px 18px;border-radius:16px;background:linear-gradient(120deg,#eaf6ff,#f3ecff);border:2px solid #cfe0ff;text-align:center}
+.kol-toda-sign a{color:#3d4fd6;font-weight:700}
+</style>
+<meta property="og:title" content="חידוני הלכה">
+<meta property="og:description" content="חִידוֹנֵי הֲלָכָה לְכִתּוֹת ג׳–ו׳ מִתּוֹךְ פְּנִינֵי הֲלָכָה, בְּשָׁלוֹשׁ רָמוֹת, עִם נְקֻדּוֹת וְלוּחַ מוֹבִילִים.">
+<meta property="og:image" content="https://yudataub.github.io/kol-toda-og/og/sr-halacha-quiz-index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/halacha-quiz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/halacha-quiz/">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1>🎯 חִידוֹנֵי הֲלָכָה</h1>
+  <div>לוֹמְדִים הֲלָכָה בְּאַהֲבָה – וְעוֹלִים רָמָה אַחַר רָמָה</div>
+  <a class="all-link" href="all.html" style="display:inline-block;margin:6px 0 2px;padding:4px 16px;border-radius:999px;background:rgba(255,255,255,.22);color:inherit;text-decoration:none;font-weight:700">📚 כָּל הַחִידוֹנִים יַחַד – הֲלָכָה, מִדּוֹת, חַגִּים, תְּפִלָּה וֶאֱמוּנָה ←</a><div style="font-size:.85em;opacity:.9">📖 עַל פִּי סִפְרֵי פְּנִינֵי הֲלָכָה שֶׁל הָרַב אֱלִיעֶזֶר מֶלָמֵד</div>
+</header>
+<!-- מסך רישום משותף (build.py מכניס אותו במקום __REG__ בדף הבית, בחידונים ובדף "שלי") – מ-5.11.2026.
+     שומר ב-localStorage "hq-me" = {name, cls, school, grade}. אותם שם+כיתה+בית ספר בכל מחשב = אותו תלמיד בשרת.
+     מ-6.11 (המשתמש): אי אפשר לדלג – השם חובה (גם מי שנכנס מקישור ישיר לחידון). כיתה ובית ספר רצויים, לא חובה. הכפתור בפינה הימנית (.me-btn, או #regChip שנוצר כאן) מציג את השם ופותח את המסך. -->
+<style>
+#regScreen{position:fixed;top:0;right:0;bottom:0;left:0;z-index:9999;background:linear-gradient(135deg,#fff3e6,#f1ebff);display:none;align-items:center;justify-content:center;padding:16px;overflow:auto}
+#regScreen.on{display:flex}
+#regScreen .rbox{background:#fff;border-radius:26px;box-shadow:0 10px 40px rgba(60,40,120,.18);padding:26px 22px;max-width:440px;width:100%;text-align:center;font-family:Rubik,Arial,sans-serif;color:#2b2340;line-height:1.7}
+#regScreen h2{margin:0 0 4px;font-size:1.7em}
+#regScreen .rsub{color:#6b6385;margin:0 0 16px}
+#regScreen label{display:block;text-align:right;font-weight:700;margin:10px 0 4px}
+#regScreen input,#regScreen select{width:100%;font:inherit;font-size:1.1em;padding:10px 14px;border:2px solid #cfc3ff;border-radius:14px;outline:none;background:#fff}
+#regScreen input:focus,#regScreen select:focus{border-color:#7b5cff}
+#regScreen .rrow{display:flex;gap:10px}
+#regScreen .rrow>div{flex:1}
+#regScreen .rgo{margin-top:18px;width:100%;border:0;border-radius:16px;padding:13px;font:inherit;font-size:1.2em;font-weight:800;color:#fff;cursor:pointer;background:linear-gradient(120deg,#ff9a3c,#ff5e7e 55%,#7b5cff)}
+#regScreen .rskip{margin-top:10px;background:none;border:0;color:#6b6385;font:inherit;text-decoration:underline;cursor:pointer}
+#regScreen .rmsg{color:#c0392b;font-weight:700;min-height:1.4em;margin-top:6px}
+#regScreen .rnote{font-size:.88em;color:#6b6385;margin-top:12px}
+#regChip{position:absolute;top:10px;right:12px;background:rgba(255,255,255,.92);color:#5a3fd6;font-weight:700;font-size:.8em;border-radius:999px;padding:5px 12px;text-decoration:none;cursor:pointer;border:0;font-family:inherit;z-index:5}
+.top{position:relative}
+.me-btn.named{max-width:46vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.inq .me-btn.named{display:inline-block;font-size:.72em;top:6px;padding:3px 10px}
+#lbBtn{position:absolute;top:44px;right:12px;background:rgba(255,255,255,.92);color:#b7791f;font-weight:800;font-size:.8em;border-radius:999px;padding:5px 12px;border:0;cursor:pointer;font-family:inherit;z-index:5}
+body.inq #lbBtn{top:6px;right:auto;left:50%;transform:translateX(-50%);font-size:.72em;padding:3px 10px}
+header.top.hasreg{padding-top:84px}
+body.inq header.top.hasreg{padding-top:34px}
+body.inq .ptsbadge{top:40px}   /* 14.11: מתחת לכפתור השם, שלא יסתיר אותו */
+#lbScreen{position:fixed;top:0;right:0;bottom:0;left:0;z-index:9998;background:rgba(30,20,60,.55);display:none;align-items:flex-start;justify-content:center;padding:16px;overflow:auto}
+#lbScreen.on{display:flex}
+#lbScreen .rbox{background:#fff;border-radius:24px;max-width:520px;width:100%;padding:20px 18px;font-family:Rubik,Arial,sans-serif;color:#2b2340;line-height:1.6;margin-top:20px}
+#lbScreen h2{margin:0 0 8px;text-align:center}
+#lbScreen h3{margin:14px 0 4px;font-size:1.05em}
+#lbScreen ol{margin:0;padding-inline-start:26px}
+#lbScreen li{padding:3px 0;border-bottom:1px dashed #eee}
+#lbScreen li.me{background:#fff6c2;font-weight:800;border-radius:8px}
+#lbScreen li .p{float:left;font-weight:800;color:#7b5cff}
+#lbScreen li .c{color:#6b6385;font-size:.85em}
+#lbScreen .x{display:block;margin:14px auto 0;border:0;border-radius:14px;padding:10px 26px;font:inherit;font-weight:800;color:#fff;background:#7b5cff;cursor:pointer}
+</style>
+<div id="lbScreen" role="dialog" aria-modal="true" aria-labelledby="lbTtl">
+  <div class="rbox">
+    <h2 id="lbTtl">🏆 לוּחַ הַמְּצֻיָּנִים</h2>
+    <div id="lbQuizWrap" style="display:none"><h3>🎯 בַּחִידוֹן הַזֶּה</h3><ol id="lbQuiz"></ol></div>
+    <h3>⭐ הַכִּי הַרְבֵּה נְקֻדּוֹת – כָּל הַחִידוֹנִים</h3><ol id="lbAll"></ol>
+    <h3>🏫 הַכִּתּוֹת הַמּוֹבִילוֹת</h3><ol id="lbCls"></ol>
+    <button class="x" id="lbClose">סְגִירָה</button>
+  </div>
+</div>
+<div id="regScreen" role="dialog" aria-modal="true" aria-labelledby="regTtl">
+  <div class="rbox">
+    <h2 id="regTtl">👋 שָׁלוֹם וּבְרוּכִים הַבָּאִים!</h2>
+    <p class="rsub">לִפְנֵי שֶׁמַּתְחִילִים – מִי אַתֶּם?</p>
+    <label for="regName">הַשֵּׁם שֶׁלִּי</label>
+    <input id="regName" maxlength="30" autocomplete="off" placeholder="שֵׁם פְּרָטִי וְשֵׁם מִשְׁפָּחָה">
+    <label for="regSchool">בֵּית הַסֵּפֶר</label>
+    <input id="regSchool" maxlength="40" autocomplete="off" placeholder="שֵׁם בֵּית הַסֵּפֶר וְהָעִיר">
+    <div class="rrow">
+      <div>
+        <label for="regGrade">כִּתָּה</label>
+        <select id="regGrade">
+          <option value="">— בַּחֲרוּ —</option>
+          <option value="a">א׳</option><option value="b">ב׳</option><option value="c">ג׳</option><option value="d">ד׳</option>
+          <option value="e">ה׳</option><option value="f">ו׳</option><option value="g">ז׳</option><option value="h">ח׳</option>
+        </select>
+      </div>
+      <div>
+        <label for="regNum">מִסְפַּר כִּתָּה</label>
+        <input id="regNum" maxlength="3" inputmode="numeric" autocomplete="off" placeholder="לְמָשָׁל 2">
+      </div>
+    </div>
+    <div class="rmsg" id="regMsg"></div>
+    <button class="rgo" id="regGo">✅ נִרְשָׁמִים וּמַתְחִילִים</button>
+    <button class="rskip" id="regSkip" style="display:none">סְגִירָה</button>
+    <button class="rskip" id="regOther" style="display:none">🔄 תַּלְמִיד אַחֵר – לְהִתְחִיל מֵחָדָשׁ</button>
+    <p class="rnote">✍️ הַשֵּׁם – חוֹבָה. כִּתָּה וּבֵית סֵפֶר – מְאוֹד כְּדַאי: רַק כָּךְ נִכְנָסִים לְלוּחַ הַמְּצֻיָּנִים.</p>
+    <p class="rnote">💡 בְּכָל מַחְשֵׁב בָּעוֹלָם: כּוֹתְבִים אוֹתוֹ שֵׁם, אוֹתוֹ בֵּית סֵפֶר וְאוֹתָהּ כִּתָּה – וּמַמְשִׁיכִים מֵהַמָּקוֹם שֶׁעֲצַרְתֶּם, עִם כָּל הַנְּקֻדּוֹת.</p>
+  </div>
+</div>
+<script>
+(function () {
+  var GR = { a: "א", b: "ב", c: "ג", d: "ד", e: "ה", f: "ו", g: "ז", h: "ח" };
+  function g(id) { return document.getElementById(id); }
+  function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function put(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
+  function me() { try { return JSON.parse(get("hq-me") || "null") || {}; } catch (e) { return {}; } }
+  function registered(m) { return !!(m && m.name && m.cls && m.school); }
+  function hasName(m) { return !!(m && m.name); }
+  function gradeOf(cls) {   // "ד׳ 2" -> d (תלמידים שנרשמו לפני המסך הזה)
+    var h = String(cls || "").replace(/[^א-ת]/g, "").charAt(0);
+    for (var k in GR) if (GR[k] === h) return k;
+    return "";
+  }
+  function open() {
+    var m = me();
+    g("regName").value = m.name || ""; g("regSchool").value = m.school || "";
+    g("regGrade").value = m.grade || gradeOf(m.cls); g("regNum").value = (String(m.cls || "").match(/\d+/) || [""])[0];
+    g("regOther").style.display = registered(m) ? "" : "none";
+    g("regSkip").style.display = hasName(m) ? "" : "none";   // בְּלִי שֵׁם – אֵין סְגִירָה
+    g("regMsg").textContent = "";
+    g("regScreen").classList.add("on");
+    setTimeout(function () { (registered(m) ? g("regGo") : g("regName")).focus(); }, 50);
+  }
+  function close() { g("regScreen").classList.remove("on"); }
+  function save() {
+    var n = g("regName").value.trim(), s = g("regSchool").value.trim(), gr = g("regGrade").value, num = g("regNum").value.replace(/\D/g, "");
+    if (!n) { g("regMsg").textContent = "✍️ כִּתְבוּ אֶת הַשֵּׁם"; g("regName").focus(); return; }
+    var old = me(), cls = gr ? GR[gr] + "׳" + (num ? " " + num : "") : "";
+    put("hq-me", JSON.stringify({ name: n, cls: cls, school: s, grade: gr }));
+    put("hq-skip", null);
+    if (old.name !== n || old.cls !== cls || old.school !== s) location.reload(); else close();
+  }
+  function chip() {
+    var m = me(), b = document.querySelector(".me-btn"), label = hasName(m) ? "👤 " + m.name : "👤 הַרְשָׁמָה";
+    if (!b) {   // דפים בלי כפתור "שלי" (דף הבית): כפתור משלנו בפינה הימנית
+      var top = document.querySelector("header.top"); if (!top) return;
+      b = document.createElement("a"); b.id = "regChip"; b.href = "profile.html"; top.appendChild(b);
+    }
+    if (hasName(m)) { b.textContent = label; b.title = (m.cls ? "הַכִּתָּה: " + m.cls + " · " + m.school : "הוֹסִיפוּ כִּתָּה וּבֵית סֵפֶר") + " (לְהַחְלָפָה – ✏️)"; b.classList.add("named"); }
+    if (!hasName(m)) { b.textContent = label; b.onclick = function (e) { e.preventDefault(); open(); }; return; }
+    var pen = document.createElement("button"); pen.type = "button"; pen.textContent = "✏️"; pen.title = "לְהַחְלִיף שֵׁם / כִּתָּה";
+    pen.style.cssText = "background:none;border:0;cursor:pointer;font-size:1em;margin-inline-start:4px;padding:0";
+    pen.onclick = function (e) { e.preventDefault(); e.stopPropagation(); open(); };
+    b.appendChild(pen);
+  }
+  g("regGo").onclick = save;
+  g("regSkip").onclick = function () { if (hasName(me())) close(); };
+  g("regOther").onclick = function () {
+    put("hq-me", null); put("hq-skip", null);
+    g("regName").value = g("regSchool").value = g("regNum").value = ""; g("regGrade").value = "";
+    g("regOther").style.display = "none"; g("regName").focus();
+  };
+  ["regName", "regSchool", "regNum"].forEach(function (id) { g(id).addEventListener("keydown", function (e) { if (e.key === "Enter") save(); }); });
+  /* לוח המצוינים – תמיד אפשר לפתוח (כפתור 🏆 בכותרת) */
+  function nk(x) { return String(x || "").toLowerCase().replace(/[^א-תa-z0-9]/g, ""); }
+  function esc2(x) { var d = document.createElement("div"); d.textContent = x == null ? "" : String(x); return d.innerHTML; }
+  function li(r, v, mine) { return '<li class="' + (mine ? "me" : "") + '"><span class="p">' + v + "</span>" + esc2(r.name || r.cls) + ' <span class="c">' + esc2(r.name ? [r.cls, r.school].filter(Boolean).join(", ") : r.school + " · " + r.students + " תַּלְמִידִים") + "</span></li>"; }
+  function fill(id, url, row) {
+    g(id).innerHTML = "<li>טוֹעֵן…</li>";
+    fetch(url).then(function (r) { return r.json(); }).then(function (d) {
+      g(id).innerHTML = (d.top || []).map(row).join("") || "<li>עוֹד אֵין כָּאן אַף אֶחָד – אוּלַי אַתֶּם הָרִאשׁוֹנִים? 🙂</li>";
+    }).catch(function () { g(id).innerHTML = "<li>לֹא נִטְעַן כָּרֶגַע</li>"; });
+  }
+  function openLb() {
+    var api = window.API_URL, m = me(), isMe = function (r) { return registered(m) && nk(r.name) === nk(m.name) && nk(r.cls) === nk(m.cls) && nk(r.school) === nk(m.school); };
+    g("lbScreen").classList.add("on");
+    if (!api) { g("lbAll").innerHTML = g("lbCls").innerHTML = "<li>הַלּוּחַ יִפָּתַח בְּקָרוֹב</li>"; return; }
+    if (window.QUIZ && QUIZ.id) { g("lbQuizWrap").style.display = ""; fill("lbQuiz", api + "?action=board&limit=10&game=" + encodeURIComponent(QUIZ.id), function (r) { return li(r, r.score, isMe(r)); }); }
+    fill("lbAll", api + "?action=points&limit=10", function (r) { return li(r, r.points, isMe(r)); });
+    fill("lbCls", api + "?action=classes&limit=10", function (r) { return li(r, r.avg, registered(m) && nk(r.cls) === nk(m.cls) && nk(r.school) === nk(m.school)); });
+  }
+  (function () {
+    var top = document.querySelector("header.top"); if (!top) return;
+    var b = document.createElement("button"); b.id = "lbBtn"; b.type = "button"; b.textContent = "🏆 לוּחַ הַמְּצֻיָּנִים"; b.onclick = openLb; top.appendChild(b); top.classList.add("hasreg");
+    g("lbClose").onclick = function () { g("lbScreen").classList.remove("on"); };
+    g("lbScreen").addEventListener("click", function (e) { if (e.target.id === "lbScreen") g("lbScreen").classList.remove("on"); });
+  })();
+  window.HQREG = { openLb: openLb, open: open, me: me, registered: registered, hasName: hasName, gradeOf: gradeOf };
+  chip();
+  if (!hasName(me())) open();   // אֵין שֵׁם – הַמָּסָךְ נִפְתָּח תָּמִיד (גַּם בְּקִשּׁוּר יָשִׁיר לְחִידוֹן)
+})();
+</script>
+
+<main class="wrap">
+  <div class="find">
+    <label for="q">🔍 חַפְּשׂוּ נוֹשֵׂא</label>
+    <input id="q" type="search" placeholder="לְמָשָׁל: תְּפִלַּת הַדֶּרֶךְ, בִּרְכַּת הַמָּזוֹן, נֵרוֹת חֲנֻכָּה" autocomplete="off">
+    <div class="hint">מוֹצְאִים חִידוֹנִים וּפִרְקֵי לִמּוּד לְפִי כָּל מִלָּה – גַּם בְּלִי נִקּוּד</div>
+    <div id="res"></div>
+  </div>
+  <div class="how">
+    בְּכָל חִידוֹן: קֹדֶם לוֹמְדִים אֶת הַהֲלָכוֹת 📜, וְאָז שָׁלוֹשׁ רָמוֹת –
+    <b>א׳</b> שְׁאֵלוֹת עִם תְּמוּנוֹת, <b>ב׳</b> שְׁאֵלוֹת לַחֲכָמִים, <b>ג׳</b> כּוֹתְבִים אֶת הַתְּשׁוּבָה בְּעַצְמְכֶם.
+    כָּל חִידוֹן מוֹסִיף נְקֻדּוֹת, וּבַסּוֹף רוֹאִים אֶת הָעֲשָׂרָה הַמּוֹבִילִים! ⭐
+  </div>
+  <div class="how" style="text-align:center;font-weight:700;font-size:1.08em">
+    <a href="guide.html">📘 מדריך למורה, קישורים ומיפוי כל ההלכות ←</a>
+  </div>
+  <div class="how" style="text-align:center;font-weight:700">
+    <a href="learn/">📖 לומדים הלכה – כל ההלכות לילדים, מנוקד ומאויר</a> ·
+    <a href="learn/sefer/">📚 ספרי פניני הלכה המלאים</a>
+  </div>
+  <div class="pts" id="pts"></div>
+  <h2 id="tefila">🙏 הִלְכוֹת תְּפִלָּה</h2>
+<a class="qc" href="tefila-01.html" data-id="tefila-01" style="--a:#ff9a3c;--b:#7b5cff"><b>1</b><span><strong>בֹּקֶר טוֹב לַה׳</strong><small>הַשְׁכָּמַת הַבֹּקֶר, נְטִילַת יָדַיִם, בִּרְכוֹת הַשַּׁחַר וּבִרְכַּת הַתּוֹרָה</small></span><em></em></a>
+<a class="qc" href="tefila-01m.html" data-id="tefila-01m" style="--a:#ff9a3c;--b:#7b5cff"><b>🧠</b><span><strong>🧠 מְיֻמָּנֻיּוֹת – בֹּקֶר טוֹב לַה׳</strong><small>מֵאַיִן זֶה בָּא, לְשׁוֹן חֲכָמִים, מַעֲמַד הַדִּין, מִקְרֶה–דִּין–טַעַם וּמֻשָּׂגֵי יְסוֹד – בְּהִלְכוֹת הַשְׁכָּמַת הַבֹּקֶר</small></span><em></em></a>
+<a class="qc" href="tefila-02.html" data-id="tefila-02" style="--a:#2ec4b6;--b:#8338ec"><b>2</b><span><strong>בָּאִים לְבֵית ה׳</strong><small>הַמִּנְיָן, בֵּית הַכְּנֶסֶת וְהַהֲכָנוֹת לַתְּפִלָּה</small></span><em></em></a>
+<a class="qc" href="tefila-03.html" data-id="tefila-03" style="--a:#ffbe0b;--b:#ff006e"><b>3</b><span><strong>שָׁרִים וּמַמְלִיכִים</strong><small>פְּסוּקֵי דְּזִמְרָה, קְרִיאַת שְׁמַע וּבִרְכוֹתֶיהָ</small></span><em></em></a>
+<a class="qc" href="tefila-04.html" data-id="tefila-04" style="--a:#3a0ca3;--b:#4cc9f0"><b>4</b><span><strong>עוֹמְדִים לִפְנֵי הַמֶּלֶךְ</strong><small>תְּפִלַּת הָעֲמִידָה – שְׁמוֹנֶה עֶשְׂרֵה: עֲמִידָה, כִּוּוּן, לַחַשׁ, כְּרִיעוֹת וְכַוָּנָה</small></span><em></em></a>
+<a class="qc" href="tefila-05.html" data-id="tefila-05" style="--a:#06d6a0;--b:#073b4c"><b>5</b><span><strong>תַּחֲנוּן, תּוֹרָה וְקַדִּישׁ</strong><small>נְפִילַת אַפַּיִם, קְרִיאַת הַתּוֹרָה וְסִיּוּם תְּפִלַּת שַׁחֲרִית</small></span><em></em></a>
+<a class="qc" href="tefila-06.html" data-id="tefila-06" style="--a:#ff7b00;--b:#5a189a"><b>6</b><span><strong>מִנְחָה, עַרְבִית וְלַיְלָה טוֹב</strong><small>תְּפִלַּת מִנְחָה, תְּפִלַּת מַעֲרִיב וּקְרִיאַת שְׁמַע עַל הַמִּטָּה</small></span><em></em></a>
+<a class="qc" href="tefila-07.html" data-id="tefila-07" style="--a:#5e60ce;--b:#ffd166"><b>7</b><span><strong>שׁוֹמְעִים, עוֹנִים וּמִתְבָּרְכִים</strong><small>חֲזָרַת הַשַּׁ״ץ, אָמֵן, קְדֻשָּׁה, מוֹדִים דְּרַבָּנָן וּבִרְכַּת כֹּהֲנִים</small></span><em></em></a>
+<a class="qc" href="tefila-08.html" data-id="tefila-08" style="--a:#f15bb5;--b:#00bbf9"><b>8</b><span><strong>מִתְכּוֹנְנִים לְשַׁחֲרִית</strong><small>יְסוֹדוֹת הַתְּפִלָּה, נֻסְחָאוֹת וּמִנְהֲגֵי הָעֵדוֹת, זְמַן שַׁחֲרִית, לִפְנֵי הַתְּפִלָּה וְסֵדֶר הַקָּרְבָּנוֹת</small></span><em></em></a>
+<a class="qc" href="tefila-mk.html" data-id="tefila-mk" style="--a:#f59e0b;--b:#14b8a6"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – הִלְכוֹת תְּפִלָּה</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּכָל הִלְכוֹת הַתְּפִלָּה</small></span><em></em></a>
+<h2 id="nashim">🌸 תְּפִלַּת בָּנוֹת</h2>
+<a class="qc" href="nashim-01.html" data-id="nashim-01" style="--a:#e4578b;--b:#ffd166"><b>1</b><span><strong>גַּם אֲנִי מִתְפַּלֶּלֶת</strong><small>בְּמָה בָּנוֹת חַיָּבוֹת, מִמָּה הֵן פְּטוּרוֹת, וּמָה מוֹסִיף מַעֲלָה</small></span><em></em></a>
+<a class="qc" href="nashim-02.html" data-id="nashim-02" style="--a:#f4a261;--b:#2a9d8f"><b>2</b><span><strong>בֹּקֶר שֶׁל בַּת</strong><small>צְנִיעוּת, נְטִילַת יָדַיִם, בִּרְכוֹת הַשַּׁחַר וְהַתּוֹרָה, וְלִפְנֵי הַתְּפִלָּה</small></span><em></em></a>
+<a class="qc" href="nashim-03.html" data-id="nashim-03" style="--a:#7b2cbf;--b:#fee440"><b>3</b><span><strong>עוֹמֶדֶת לִפְנֵי הַמֶּלֶךְ</strong><small>מָקוֹם, לְבוּשׁ וְהִתְנַהֲגוּת בִּתְפִלַּת הָעֲמִידָה</small></span><em></em></a>
+<a class="qc" href="nashim-04.html" data-id="nashim-04" style="--a:#c9184a;--b:#ffd6a5"><b>4</b><span><strong>בַּת בְּבֵית הַכְּנֶסֶת וּבַשַּׁבָּת</strong><small>מִנְיָן, קַדִּישׁ וּ״בָרְכוּ״, קְדֻשַּׁת בֵּית הַכְּנֶסֶת, תְּפִלּוֹת הַשַּׁבָּת וְהַחַגִּים</small></span><em></em></a>
+<a class="qc" href="nashim-mk.html" data-id="nashim-mk" style="--a:#ec4899;--b:#f59e0b"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – תְּפִלַּת בָּנוֹת</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּהִלְכוֹת תְּפִלַּת הַנָּשִׁים</small></span><em></em></a>
+<h2 id="berachot">🍎 הִלְכוֹת בְּרָכוֹת</h2>
+<a class="qc" href="berachot-01.html" data-id="berachot-01" style="--a:#ff9f1c;--b:#7209b7"><b>1</b><span><strong>תּוֹדָה לַה׳ וְיָדַיִם טְהוֹרוֹת</strong><small>מִצְוַת הַהוֹדָאָה, סוּגֵי הַבְּרָכוֹת, עֲנִיַּת אָמֵן וּנְטִילַת יָדַיִם לַסְּעוּדָה</small></span><em></em></a>
+<a class="qc" href="berachot-02.html" data-id="berachot-02" style="--a:#f4a261;--b:#264653"><b>2</b><span><strong>הַמּוֹצִיא לֶחֶם מִן הָאָרֶץ</strong><small>בִּרְכַּת הַלֶּחֶם, בְּצִיעַת הַפַּת, הַמֶּלַח, וּמָה נִפְטָר בַּסְּעוּדָה</small></span><em></em></a>
+<a class="qc" href="berachot-03.html" data-id="berachot-03" style="--a:#2a9d8f;--b:#277da1"><b>3</b><span><strong>אָכַלְנוּ, שָׂבַעְנוּ – וּמְבָרְכִים</strong><small>בִּרְכַּת הַמָּזוֹן וְזִמּוּן</small></span><em></em></a>
+<a class="qc" href="berachot-04.html" data-id="berachot-04" style="--a:#bc6c25;--b:#6a040f"><b>4</b><span><strong>מִן הַשָּׂדֶה וּמִן הַכֶּרֶם</strong><small>בִּרְכוֹת חֲמֵשֶׁת מִינֵי דָּגָן וּבִרְכַּת הַיַּיִן</small></span><em></em></a>
+<a class="qc" href="berachot-05.html" data-id="berachot-05" style="--a:#80b918;--b:#f77f00"><b>5</b><span><strong>הָעֵץ, הָאֲדָמָה וְשֶׁהַכֹּל</strong><small>בִּרְכוֹת הַפֵּרוֹת וְ״שֶׁהַכֹּל״, וּכְלָלֵי הַבְּרָכָה הָרִאשׁוֹנָה</small></span><em></em></a>
+<a class="qc" href="berachot-06.html" data-id="berachot-06" style="--a:#4361ee;--b:#f72585"><b>6</b><span><strong>בְּרָכָה אַחֲרוֹנָה, עִקָּר וְטָפֵל</strong><small>מֵעֵין שָׁלֹשׁ, בּוֹרֵא נְפָשׁוֹת, שִׁעוּר כְּזַיִת – וְאֵיךְ מְבָרְכִים עַל מַאֲכָל מְעֹרָב</small></span><em></em></a>
+<a class="qc" href="berachot-07.html" data-id="berachot-07" style="--a:#9d4edd;--b:#3c096c"><b>7</b><span><strong>בְּרָכָה בִּמְקוֹמָהּ וְשֻׁלְחָן שֶׁל חֶסֶד</strong><small>כְּלָלֵי הַבְּרָכוֹת, עֲנִיַּת אָמֵן, וְדֶרֶךְ אֶרֶץ בַּסְּעוּדָה</small></span><em></em></a>
+<a class="qc" href="berachot-08.html" data-id="berachot-08" style="--a:#00b4d8;--b:#ffb703"><b>8</b><span><strong>רֵיחַ טוֹב וּמַרְאוֹת נִפְלָאִים</strong><small>בִּרְכוֹת הָרֵיחַ וּבִרְכוֹת הָרְאִיָּה: קֶשֶׁת, בְּרָקִים, יָם, הָרִים וְאִילָנוֹת פּוֹרְחִים</small></span><em></em></a>
+<a class="qc" href="berachot-09.html" data-id="berachot-09" style="--a:#ef476f;--b:#118ab2"><b>9</b><span><strong>תּוֹדָה עַל כָּל טוֹבָה</strong><small>בִּרְכַּת הַגּוֹמֵל, שֶׁהֶחֱיָנוּ, הַטּוֹב וְהַמֵּטִיב, דַּיַּן הָאֱמֶת וּתְפִלַּת הַדֶּרֶךְ</small></span><em></em></a>
+<a class="qc" href="berachot-mk.html" data-id="berachot-mk" style="--a:#ef4444;--b:#f59e0b"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – הִלְכוֹת בְּרָכוֹת</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּכָל הִלְכוֹת הַבְּרָכוֹת</small></span><em></em></a>
+<h2 id="mitzvot">🧵 צִיצִית, תְּפִלִּין וּמְזוּזָה</h2>
+<a class="qc" href="mitzvot-01.html" data-id="mitzvot-01" style="--a:#4895ef;--b:#3f37c9"><b>1</b><span><strong>צִיצִית וְכִפָּה</strong><small>הַבֶּגֶד שֶׁל עַם יִשְׂרָאֵל, אַרְבַּע כְּנָפוֹת, זְמַן הַצִּיצִית וְהַכִּפָּה שֶׁעַל הָרֹאשׁ</small></span><em></em></a>
+<a class="qc" href="mitzvot-02.html" data-id="mitzvot-02" style="--a:#2b2d42;--b:#ef233c"><b>2</b><span><strong>תְּפִלִּין א׳ – אוֹת וְכֶתֶר</strong><small>מָה יֵשׁ בַּתְּפִלִּין, מָה הֵן אוֹמְרוֹת לָנוּ, וְאֵיךְ שׁוֹמְרִים עַל כְּבוֹדָן – לִקְרַאת בַּר מִצְוָה</small></span><em></em></a>
+<a class="qc" href="mitzvot-03.html" data-id="mitzvot-03" style="--a:#3d405b;--b:#81b29a"><b>3</b><span><strong>תְּפִלִּין ב׳ – מַנִּיחִים כַּהֲלָכָה</strong><small>מְקוֹם הַתְּפִלִּין, הַסֵּדֶר, הַבְּרָכָה, בְּלִי הֶפְסֵק – וּמָתַי לֹא מַנִּיחִים. לְחָתָן בַּר מִצְוָה</small></span><em></em></a>
+<a class="qc" href="mitzvot-04.html" data-id="mitzvot-04" style="--a:#ffb703;--b:#219ebc"><b>4</b><span><strong>מְזוּזָה – שְׁמַע יִשְׂרָאֵל בַּפֶּתַח</strong><small>אֵיפֹה קוֹבְעִים, בְּאֵיזֶה צַד וּבְאֵיזֶה גֹּבַהּ, מָה מְבָרְכִים, וּמָתַי בּוֹדְקִים</small></span><em></em></a>
+<a class="qc" href="mitzvot-mk.html" data-id="mitzvot-mk" style="--a:#0ea5e9;--b:#f59e0b"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – צִיצִית, תְּפִלִּין וּמְזוּזָה</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁל הִלְכוֹת כִּפָּה, צִיצִית, תְּפִלִּין וּמְזוּזָה</small></span><em></em></a>
+<h2 id="shabbat">🕯️ הִלְכוֹת שַׁבָּת</h2>
+<a class="qc" href="shabbat-01.html" data-id="shabbat-01" style="--a:#5f0f40;--b:#fb8b24"><b>1</b><span><strong>הַשַּׁבָּת – מַתָּנָה שֶׁל אַהֲבָה</strong><small>עֵרֶךְ הַשַּׁבָּת, הַהֲכָנוֹת לְשַׁבָּת, וּזְמַנֵּי כְּנִיסָתָהּ וִיצִיאָתָהּ</small></span><em></em></a>
+<a class="qc" href="shabbat-02.html" data-id="shabbat-02" style="--a:#ffb703;--b:#8338ec"><b>2</b><span><strong>נֵרוֹת שֶׁל שָׁלוֹם וְיוֹם שֶׁל תּוֹרָה</strong><small>הַדְלָקַת נֵרוֹת שַׁבָּת, לִמּוּד תּוֹרָה, קְרִיאַת הַתּוֹרָה וּתְפִלּוֹת הַשַּׁבָּת</small></span><em></em></a>
+<a class="qc" href="shabbat-03.html" data-id="shabbat-03" style="--a:#9d0208;--b:#ffba08"><b>3</b><span><strong>קִדּוּשׁ וּסְעוּדוֹת שֶׁל עֹנֶג</strong><small>הִלְכוֹת קִדּוּשׁ, כּוֹס שֶׁל בְּרָכָה, שָׁלֹשׁ סְעוּדוֹת, לֶחֶם מִשְׁנֶה וּמְלַוֶּה מַלְכָּה</small></span><em></em></a>
+<a class="qc" href="shabbat-04.html" data-id="shabbat-04" style="--a:#3a0ca3;--b:#f72585"><b>4</b><span><strong>הַבְדָּלָה וּמְלֶאכֶת מַחֲשֶׁבֶת</strong><small>הַבְדָּלָה וּמוֹצָאֵי שַׁבָּת, ל״ט הַמְּלָאכוֹת וּכְלָלֵי הַמְּלָאכוֹת</small></span><em></em></a>
+<a class="qc" href="shabbat-05.html" data-id="shabbat-05" style="--a:#e85d04;--b:#370617"><b>5</b><span><strong>אֹכֶל חַם וְחַמִּין שֶׁל שַׁבָּת</strong><small>מְלֶאכֶת בִּשּׁוּל: חִמּוּם אֹכֶל, פְּלָטָה, כְּלִי רִאשׁוֹן, שֵׁנִי וּשְׁלִישִׁי, וְהַטְמָנָה</small></span><em></em></a>
+<a class="qc" href="shabbat-06.html" data-id="shabbat-06" style="--a:#38b000;--b:#ffd60a"><b>6</b><span><strong>בּוֹרְרִים אֶת הַטּוֹב</strong><small>בּוֹרֵר, דָּשׁ, טוֹחֵן, לָשׁ וְסוֹחֵט – הֲכָנַת אֹכֶל בְּשַׁבָּת</small></span><em></em></a>
+<a class="qc" href="shabbat-07.html" data-id="shabbat-07" style="--a:#0077b6;--b:#ff006e"><b>7</b><span><strong>בֶּגֶד, גּוּף וּבַיִת בְּשַׁבָּת</strong><small>כִּבּוּס, תְּפִירָה וּקְשָׁרִים, הַטִּפּוּל בַּגּוּף, בּוֹנֶה וְסוֹתֵר בַּבַּיִת וּבַכֵּלִים</small></span><em></em></a>
+<a class="qc" href="shabbat-08.html" data-id="shabbat-08" style="--a:#14213d;--b:#e63946"><b>8</b><span><strong>אוֹר, אֵשׁ וְאוֹתִיּוֹת בְּשַׁבָּת</strong><small>מַבְעִיר וּמְכַבֶּה, חַשְׁמַל וּמַכְשִׁירָיו, כּוֹתֵב, מוֹחֵק וְצוֹבֵעַ</small></span><em></em></a>
+<a class="qc" href="shabbat-09.html" data-id="shabbat-09" style="--a:#2d6a4f;--b:#d4a373"><b>9</b><span><strong>הַגִּנָּה, הַחַיּוֹת וְהָרְחוֹב</strong><small>מְלָאכוֹת שֶׁבַּצּוֹמֵחַ, בַּעֲלֵי חַיִּים בְּשַׁבָּת וְהִלְכוֹת הוֹצָאָה</small></span><em></em></a>
+<a class="qc" href="shabbat-10.html" data-id="shabbat-10" style="--a:#6a4c93;--b:#8ac926"><b>10</b><span><strong>יוֹם שֶׁל מְנוּחָה וּקְדֻשָּׁה</strong><small>צִבְיוֹן הַשַּׁבָּת – הֲלִיכָה, דִּבּוּר, מִשְׂחָקִים וְקִנְיָה – וְהִלְכוֹת מֻקְצֶה</small></span><em></em></a>
+<a class="qc" href="shabbat-11.html" data-id="shabbat-11" style="--a:#ff595e;--b:#1982c4"><b>11</b><span><strong>יְלָדִים שׁוֹמְרֵי שַׁבָּת</strong><small>דִּינֵי קָטָן וּמִשְׂחֲקֵי שַׁבָּת, מְלֶאכֶת גּוֹי, מַעֲשֵׂה שַׁבָּת וְלִפְנֵי עִוֵּר</small></span><em></em></a>
+<a class="qc" href="shabbat-12.html" data-id="shabbat-12" style="--a:#073b4c;--b:#06d6a0"><b>12</b><span><strong>וָחַי בָּהֶם</strong><small>פִּקּוּחַ נֶפֶשׁ, חוֹלֶה שֶׁאֵינוֹ מְסֻכָּן, עֵרוּבִין וּתְחוּם שַׁבָּת</small></span><em></em></a>
+<a class="qc" href="shabbat-mk.html" data-id="shabbat-mk" style="--a:#f59e0b;--b:#10b981"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – הִלְכוֹת שַׁבָּת</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּכָל הִלְכוֹת הַשַּׁבָּת, מִכְּנִיסָתָהּ עַד תְּחוּמֶיהָ</small></span><em></em></a>
+<h2 id="chavero">🤝 בֵּין אָדָם לַחֲבֵרוֹ</h2>
+<a class="qc" href="chavero-01.html" data-id="chavero-01" style="--a:#ff595e;--b:#ffca3a"><b>1</b><span><strong>וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ</strong><small>לֹא שׂוֹנְאִים וְלֹא נוֹקְמִים, דָּנִים לְכַף זְכוּת, שׁוֹמְרִים אֶת הַלָּשׁוֹן וְלֹא מַעֲלִיבִים</small></span><em></em></a>
+<a class="qc" href="chavero-02.html" data-id="chavero-02" style="--a:#1982c4;--b:#8ac926"><b>2</b><span><strong>אֱמֶת וְיֹשֶׁר</strong><small>אֲמִירַת אֱמֶת, עֲמִידָה בַּדִּבּוּר, שִׁנּוּי מִפְּנֵי הַשָּׁלוֹם וְאִסּוּר גְּנֵבַת דַּעַת</small></span><em></em></a>
+<a class="qc" href="chavero-03.html" data-id="chavero-03" style="--a:#3a86ff;--b:#ff006e"><b>3</b><span><strong>לֹא תִּגְנֹבוּ</strong><small>גְּנֵבָה וּגְזֵלָה, שׁוֹאֵל שֶׁלֹּא מִדַּעַת, חֲפָצִים שֶׁהִתְחַלְּפוּ, סְפָרִים וְחֶפְצֵי מִצְוָה, וְהַצָּלַת מָמוֹן הֶחָבֵר</small></span><em></em></a>
+<a class="qc" href="chavero-04.html" data-id="chavero-04" style="--a:#2a9d8f;--b:#e76f51"><b>4</b><span><strong>מַלְוִים וְנוֹתְנִים</strong><small>מִצְוַת הַהַלְוָאָה, צְדָקָה וּמַעֲשֵׂר מִדְּמֵי הַכִּיס</small></span><em></em></a>
+<a class="qc" href="chavero-05.html" data-id="chavero-05" style="--a:#ff7b00;--b:#38b000"><b>5</b><span><strong>אוֹרְחִים וַחֲבֵרִים</strong><small>הַכְנָסַת אוֹרְחִים, חֶבְרָה טוֹבָה וְהַשְׁפָּעָה בְּאַהֲבָה</small></span><em></em></a>
+<a class="qc" href="chavero-06.html" data-id="chavero-06" style="--a:#d62828;--b:#fcbf49"><b>6</b><span><strong>שׁוֹמְרִים עַל הַחַיִּים</strong><small>מַעֲקֶה וּבְטִיחוּת בַּבַּיִת, זְהִירוּת בַּדְּרָכִים, תְּפִלַּת הַדֶּרֶךְ וְהַצָּלַת נְפָשׁוֹת</small></span><em></em></a>
+<a class="qc" href="chavero-mk.html" data-id="chavero-mk" style="--a:#f97316;--b:#22c55e"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – בֵּין אָדָם לַחֲבֵרוֹ</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּכָל הֲלָכוֹת בֵּין אָדָם לַחֲבֵרוֹ</small></span><em></em></a>
+<h2 id="kashrut">🍽️ הִלְכוֹת כַּשְׁרוּת</h2>
+<a class="qc" href="kashrut-01.html" data-id="kashrut-01" style="--a:#606c38;--b:#dda15e"><b>1</b><span><strong>בַּעֲלֵי חַיִּים בְּרַחֲמִים</strong><small>אֲכִילַת בָּשָׂר, צַעַר בַּעֲלֵי חַיִּים, שִׁלּוּחַ הַקֵּן וְסִימָנֵי הַכַּשְׁרוּת</small></span><em></em></a>
+<a class="qc" href="kashrut-02.html" data-id="kashrut-02" style="--a:#bc4749;--b:#f2e8cf"><b>2</b><span><strong>בּוֹדְקִים וְנִזְהָרִים</strong><small>דָּם וְהַכְשָׁרַת הַבָּשָׂר, בְּדִיקַת חֲרָקִים, בֵּיצִים וּדְבַשׁ</small></span><em></em></a>
+<a class="qc" href="kashrut-03.html" data-id="kashrut-03" style="--a:#457b9d;--b:#f1faee"><b>3</b><span><strong>בָּשָׂר לְחוּד וְחָלָב לְחוּד</strong><small>אִסּוּר בָּשָׂר בְּחָלָב, כֵּלִים נִפְרָדִים, פַּרְוֶה, וְהַהַמְתָּנָה בֵּין בָּשָׂר לְחָלָב</small></span><em></em></a>
+<a class="qc" href="kashrut-04.html" data-id="kashrut-04" style="--a:#2b9348;--b:#f77f00"><b>4</b><span><strong>שׁוֹמְרִים עַל הָעוֹלָם וְעַל הַגּוּף</strong><small>בַּל תַּשְׁחִית, פַּת וּבִשּׁוּלֵי גּוֹיִם, טְבִילַת כֵּלִים, בְּרִיאוּת וְהֶכְשֵׁר</small></span><em></em></a>
+<a class="qc" href="kashrut-05.html" data-id="kashrut-05" style="--a:#f4a259;--b:#8cb369"><b>5</b><span><strong>מִצְווֹת הָאָרֶץ הַטּוֹבָה</strong><small>חָדָשׁ, עָרְלָה וְנֶטַע רְבָעִי, מַתְּנוֹת עֲנִיִּים, תְּרוּמוֹת וּמַעַשְׂרוֹת וְחַלָּה</small></span><em></em></a>
+<a class="qc" href="kashrut-06.html" data-id="kashrut-06" style="--a:#3d348b;--b:#f7b801"><b>6</b><span><strong>עַם מְיֻחָד גַּם בַּמִּטְבָּח</strong><small>הַגְּזֵרוֹת עַל מַאַכְלֵי גּוֹיִם, יֵין גּוֹיִם, חָלָב וּגְבִינָה, וּבִטּוּל בְּשִׁשִּׁים</small></span><em></em></a>
+<a class="qc" href="kashrut-mk.html" data-id="kashrut-mk" style="--a:#16a34a;--b:#f59e0b"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – הִלְכוֹת כַּשְׁרוּת</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּהִלְכוֹת כַּשְׁרוּת</small></span><em></em></a>
+<h2 id="noraim">🎺 רֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים</h2>
+<a class="qc" href="noraim-01.html" data-id="noraim-01" style="--a:#6a4c93;--b:#1982c4"><b>1</b><span><strong>אֱלוּל, סְלִיחוֹת וְהַדִּין</strong><small>יְמֵי הָרָצוֹן, תְּקִיעוֹת אֱלוּל, זְמַנֵּי הַסְּלִיחוֹת וְעֶרֶב רֹאשׁ הַשָּׁנָה</small></span><em></em></a>
+<a class="qc" href="noraim-02.html" data-id="noraim-02" style="--a:#e76f51;--b:#2a9d8f"><b>2</b><span><strong>רֹאשׁ הַשָּׁנָה – מַמְלִיכִים אֶת ה׳</strong><small>יוֹם הַזִּכָּרוֹן, סְעוּדוֹת וְסִימָנִים, תְּפִלּוֹת הַחַג, תַּשְׁלִיךְ וּשְׁנֵי הַיָּמִים</small></span><em></em></a>
+<a class="qc" href="noraim-03.html" data-id="noraim-03" style="--a:#8d5524;--b:#118ab2"><b>3</b><span><strong>קוֹל הַשּׁוֹפָר</strong><small>מִצְוַת הַשּׁוֹפָר: הַקּוֹלוֹת, מֵאָה תְּקִיעוֹת, כַּוָּנָה, יְלָדִים וְדִינֵי הַשּׁוֹפָר</small></span><em></em></a>
+<a class="qc" href="noraim-04.html" data-id="noraim-04" style="--a:#3d5a80;--b:#98c1d9"><b>4</b><span><strong>עֲשֶׂרֶת יְמֵי תְּשׁוּבָה</strong><small>חֶשְׁבּוֹן נֶפֶשׁ, בַּקָּשַׁת סְלִיחָה מֵחָבֵר, שַׁבַּת שׁוּבָה, כַּפָּרוֹת וְעֶרֶב יוֹם הַכִּפּוּרִים</small></span><em></em></a>
+<a class="qc" href="noraim-05.html" data-id="noraim-05" style="--a:#264653;--b:#2a9d8f"><b>5</b><span><strong>יוֹם הַכִּפּוּרִים</strong><small>תְּפִלּוֹת הַיּוֹם וְהַוִּדּוּי, הַצּוֹם וַחֲמִשָּׁה עִנּוּיִים, חוֹלִים וִילָדִים, נְעִילָה וְהַבְדָּלָה</small></span><em></em></a>
+<a class="qc" href="noraim-mk.html" data-id="noraim-mk" style="--a:#7c3aed;--b:#0ea5e9"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – יָמִים נוֹרָאִים</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁל רֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים</small></span><em></em></a>
+<h2 id="sukkot">🌿 הִלְכוֹת סֻכּוֹת</h2>
+<a class="qc" href="sukkot-01.html" data-id="sukkot-01" style="--a:#2a9d8f;--b:#f4a261"><b>1</b><span><strong>בּוֹנִים סֻכָּה כְּשֵׁרָה</strong><small>מַשְׁמָעוּת חַג הַסֻּכּוֹת, הַסְּכָךְ, הַדְּפָנוֹת וְנוֹי הַסֻּכָּה</small></span><em></em></a>
+<a class="qc" href="sukkot-02.html" data-id="sukkot-02" style="--a:#6a4c93;--b:#ffca3a"><b>2</b><span><strong>יוֹשְׁבִים בַּסֻּכָּה</strong><small>תֵּשְׁבוּ כְּעֵין תָּדוּרוּ: אֲכִילָה, שֵׁינָה, מִצְטַעֵר וּבִרְכַּת לֵישֵׁב בַּסֻּכָּה</small></span><em></em></a>
+<a class="qc" href="sukkot-03.html" data-id="sukkot-03" style="--a:#38b000;--b:#219ebc"><b>3</b><span><strong>אַרְבָּעָה מִינִים בְּיָדַי</strong><small>אֶתְרוֹג, לוּלָב, הֲדַס וַעֲרָבָה – כַּשְׁרוּת, הִדּוּר, אִגּוּד, בְּרָכָה וְנִעְנוּעִים</small></span><em></em></a>
+<a class="qc" href="sukkot-04.html" data-id="sukkot-04" style="--a:#ef476f;--b:#ffd166"><b>4</b><span><strong>הוֹשַׁעְנָא רַבָּה וְשִׂמְחַת תּוֹרָה</strong><small>הַקָּפוֹת, חִבּוּט עֲרָבָה, שְׁמִינִי עֲצֶרֶת, שִׂמְחַת תּוֹרָה וּמִצְוַת הַקְהֵל</small></span><em></em></a>
+<a class="qc" href="sukkot-mk.html" data-id="sukkot-mk" style="--a:#16a34a;--b:#8b5cf6"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – הִלְכוֹת סֻכּוֹת</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּכָל הִלְכוֹת הַסֻּכָּה וְאַרְבַּעַת הַמִּינִים</small></span><em></em></a>
+<h2 id="chanuka">🕎 הִלְכוֹת חֲנֻכָּה</h2>
+<a class="qc" href="chanuka-01.html" data-id="chanuka-01" style="--a:#1d3557;--b:#e9c46a"><b>1</b><span><strong>נֵס פַּךְ הַשֶּׁמֶן</strong><small>יְמֵי הַחֲנֻכָּה: הַנֵּס וְהַמֶּרֶד, הַלֵּל וְ״עַל הַנִּסִּים״, סְעוּדוֹת וּמִנְהָגִים</small></span><em></em></a>
+<a class="qc" href="chanuka-02.html" data-id="chanuka-02" style="--a:#e76f51;--b:#264653"><b>2</b><span><strong>מַדְלִיקִים נֵר חֲנֻכָּה</strong><small>מְהַדְּרִין מִן הַמְּהַדְּרִין, מִי מַדְלִיק, הַבְּרָכוֹת, הַנֵּרוֹת, הַחֲנֻכִּיָּה וְהַשַּׁמָּשׁ, וְהַדְלָקָה בְּבֵית הַכְּנֶסֶת</small></span><em></em></a>
+<a class="qc" href="chanuka-03.html" data-id="chanuka-03" style="--a:#3d405b;--b:#e07a5f"><b>3</b><span><strong>אֵיפֹה וּמָתַי מַדְלִיקִים</strong><small>פִּרְסוּם הַנֵּס: פֶּתַח, חַלּוֹן וּמִרְפֶּסֶת, זְמַן הַהַדְלָקָה, שַׁבַּת חֲנֻכָּה, אוֹרְחִים, יְשִׁיבָה, מָלוֹן וְטִיּוּל</small></span><em></em></a>
+<a class="qc" href="chanuka-mk.html" data-id="chanuka-mk" style="--a:#2563eb;--b:#ef4444"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – הִלְכוֹת חֲנֻכָּה</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּהִלְכוֹת חֲנֻכָּה</small></span><em></em></a>
+<h2 id="purim">🎭 הִלְכוֹת פּוּרִים</h2>
+<a class="qc" href="purim-01.html" data-id="purim-01" style="--a:#8e44ad;--b:#16a085"><b>1</b><span><strong>מִשֶּׁנִּכְנַס אֲדָר מַרְבִּים בְּשִׂמְחָה</strong><small>חֹדֶשׁ אֲדָר, אַרְבַּע הַפָּרָשִׁיּוֹת, זְכִירַת עֲמָלֵק, תַּעֲנִית אֶסְתֵּר, מַחֲצִית הַשֶּׁקֶל וְנֵס פּוּרִים</small></span><em></em></a>
+<a class="qc" href="purim-02.html" data-id="purim-02" style="--a:#c0392b;--b:#2980b9"><b>2</b><span><strong>מִקְרָא מְגִלָּה</strong><small>פִּרְסוּם הַנֵּס, זְמַן הַקְּרִיאָה, יְלָדִים וְרַעֲשָׁנִים, מְגִלָּה כְּשֵׁרָה, כָּל מִלָּה, הַבְּרָכוֹת, "עַל הַנִּסִּים" וּמְלָאכָה בְּפוּרִים</small></span><em></em></a>
+<a class="qc" href="purim-03.html" data-id="purim-03" style="--a:#e67e22;--b:#27ae60"><b>3</b><span><strong>שִׂמְחָה, חֶסֶד וִירוּשָׁלַיִם</strong><small>מִשְׁלוֹחַ מָנוֹת, מַתָּנוֹת לָאֶבְיוֹנִים, סְעוּדַת פּוּרִים, תַּחְפֹּשׂוֹת, פְּרָזִים וּמֻקָּפִים וּפוּרִים הַמְשֻׁלָּשׁ</small></span><em></em></a>
+<a class="qc" href="purim-mk.html" data-id="purim-mk" style="--a:#ec4899;--b:#7c3aed"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – הִלְכוֹת פּוּרִים</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּהִלְכוֹת פּוּרִים</small></span><em></em></a>
+<h2 id="pesach">🍷 הִלְכוֹת פֶּסַח</h2>
+<a class="qc" href="pesach-01.html" data-id="pesach-01" style="--a:#e63946;--b:#2a9d8f"><b>1</b><span><strong>חָמֵץ וּמַצָּה – מָה הַסּוֹד?</strong><small>מַשְׁמָעוּת חַג הַפֶּסַח, מָה הוּא חָמֵץ, זְמַנֵּי הָאִסּוּר וְחָמֵץ שֶׁל גּוֹי</small></span><em></em></a>
+<a class="qc" href="pesach-02.html" data-id="pesach-02" style="--a:#f77f00;--b:#003049"><b>2</b><span><strong>מְחַפְּשִׂים וּמְבַעֲרִים</strong><small>בְּדִיקַת חָמֵץ, בִּטּוּל חָמֵץ וּשְׂרֵפַת חָמֵץ</small></span><em></em></a>
+<a class="qc" href="pesach-03.html" data-id="pesach-03" style="--a:#6a4c93;--b:#8ac926"><b>3</b><span><strong>מְכִירַת חָמֵץ, כַּשְׁרוּת וְקִטְנִיּוֹת</strong><small>מְכִירַת חָמֵץ לְגוֹי, מוּצָרִים כְּשֵׁרִים לְפֶסַח, תְּרוּפוֹת וּמִנְהַג הַקִּטְנִיּוֹת</small></span><em></em></a>
+<a class="qc" href="pesach-04.html" data-id="pesach-04" style="--a:#c9a227;--b:#3a7d44"><b>4</b><span><strong>מַצָּה שְׁמוּרָה וְעֶרֶב פֶּסַח</strong><small>הִלְכוֹת מַצָּה, מְלָאכָה וַאֲכִילָה בְּעֶרֶב פֶּסַח, תַּעֲנִית בְּכוֹרוֹת וְעֶרֶב פֶּסַח שֶׁחָל בְּשַׁבָּת</small></span><em></em></a>
+<a class="qc" href="pesach-05.html" data-id="pesach-05" style="--a:#7b2d8b;--b:#ffb703"><b>5</b><span><strong>וְהִגַּדְתָּ לְבִנְךָ</strong><small>מִצְוַת הַהַגָּדָה, הַקְּעָרָה, קַדֵּשׁ, אַרְבַּע כּוֹסוֹת, וּרְחַץ, כַּרְפַּס, יַחַץ וּמַגִּיד</small></span><em></em></a>
+<a class="qc" href="pesach-06.html" data-id="pesach-06" style="--a:#6a040f;--b:#e9c46a"><b>6</b><span><strong>מִמַּצָּה וּמָרוֹר עַד נִרְצָה</strong><small>הֲסִבָּה, מוֹצִיא מַצָּה, מָרוֹר, כּוֹרֵךְ, שֻׁלְחָן עוֹרֵךְ, צָפוּן, בָּרֵךְ, הַלֵּל וְנִרְצָה</small></span><em></em></a>
+<a class="qc" href="pesach-mk.html" data-id="pesach-mk" style="--a:#3b82f6;--b:#ef4444"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – הִלְכוֹת פֶּסַח</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּכָל הִלְכוֹת הַפֶּסַח וְלֵיל הַסֵּדֶר</small></span><em></em></a>
+<h2 id="zmanim">📅 רֹאשׁ חֹדֶשׁ, סְפִירַת הָעֹמֶר וְהַצּוֹמוֹת</h2>
+<a class="qc" href="zmanim-01.html" data-id="zmanim-01" style="--a:#3a86ff;--b:#8338ec"><b>1</b><span><strong>רֹאשׁ חֹדֶשׁ וְקִדּוּשׁ לְבָנָה</strong><small>הַחֹדֶשׁ הָעִבְרִי, סְעוּדַת רֹאשׁ חֹדֶשׁ, יַעֲלֶה וְיָבוֹא, הַלֵּל, מוּסָף וּבִרְכַּת הַלְּבָנָה</small></span><em></em></a>
+<a class="qc" href="zmanim-02.html" data-id="zmanim-02" style="--a:#ff7f11;--b:#e71d36"><b>2</b><span><strong>סְפִירַת הָעֹמֶר וְל״ג בָּעֹמֶר</strong><small>מִצְוַת הַסְּפִירָה, מִנְהֲגֵי הָאֲבֵלוּת, רַבִּי עֲקִיבָא וְרַבִּי שִׁמְעוֹן בַּר יוֹחָאי</small></span><em></em></a>
+<a class="qc" href="zmanim-03.html" data-id="zmanim-03" style="--a:#264653;--b:#e76f51"><b>3</b><span><strong>הַצּוֹמוֹת וּשְׁלֹשֶׁת הַשָּׁבוּעוֹת</strong><small>עֲשָׂרָה בְּטֵבֵת, י״ז בְּתַמּוּז וְצוֹם גְּדַלְיָה, דִּינֵי הַצּוֹמוֹת, בֵּין הַמְּצָרִים וְתִשְׁעַת הַיָּמִים</small></span><em></em></a>
+<a class="qc" href="zmanim-04.html" data-id="zmanim-04" style="--a:#3d405b;--b:#81b29a"><b>4</b><span><strong>עֶרֶב תִּשְׁעָה בְּאָב וְתִשְׁעָה בְּאָב</strong><small>הַסְּעוּדָה הַמַּפְסֶקֶת, חֲמִשָּׁה עִנּוּיִים, אֵיכָה וְקִינוֹת, מִנְהֲגֵי אֲבֵלוּת וִילָדִים בְּתִשְׁעָה בְּאָב</small></span><em></em></a>
+<a class="qc" href="zmanim-mk.html" data-id="zmanim-mk" style="--a:#64748b;--b:#f59e0b"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – רֹאשׁ חֹדֶשׁ, סְפִירַת הָעֹמֶר וְהַצּוֹמוֹת</strong><small>מָה פֵּרוּשׁ הַמּוּשָּׂגִים וְהַמִּלִּים שֶׁפּוֹגְשִׁים בְּרֹאשׁ חֹדֶשׁ, בִּסְפִירַת הָעֹמֶר וּבְצוֹמוֹת הַשָּׁנָה</small></span><em></em></a>
+<h2 id="mishpacha">👨‍👩‍👧 כִּבּוּד הוֹרִים וּמִשְׁפָּחָה</h2>
+<a class="qc" href="mishpacha-01.html" data-id="mishpacha-01" style="--a:#e76f51;--b:#2a9d8f"><b>1</b><span><strong>כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ</strong><small>כִּבּוּד וּמוֹרָא, הַמָּקוֹם שֶׁל הַהוֹרִים, קִימָה, שְׁמוֹתֵיהֶם וּשְׁנָתָם</small></span><em></em></a>
+<a class="qc" href="mishpacha-02.html" data-id="mishpacha-02" style="--a:#264653;--b:#f4a261"><b>2</b><span><strong>עוֹזְרִים בְּסֵבֶר פָּנִים יָפוֹת</strong><small>עֶזְרָה בַּבַּיִת, שְׁלִיחֻיּוֹת, הוֹרִים זְקֵנִים, שְׂכַר הַמִּצְוָה, שְׁתִיקָה וּמְחִילָה</small></span><em></em></a>
+<a class="qc" href="mishpacha-03.html" data-id="mishpacha-03" style="--a:#6a4c93;--b:#ffca3a"><b>3</b><span><strong>לִשְׁמֹעַ בְּקוֹלָם – וּלְכַבֵּד אֶת כָּל הַמִּשְׁפָּחָה</strong><small>כָּבוֹד בַּלֵּב וְכַף זְכוּת, כִּבּוּד הוֹרִים וּשְׁמִירַת מִצְווֹת, שְׁמִיעָה בְּקוֹלָם, סָבִים וְאַחִים גְּדוֹלִים</small></span><em></em></a>
+<a class="qc" href="mishpacha-04.html" data-id="mishpacha-04" style="--a:#2a9d8f;--b:#264653"><b>4</b><span><strong>בְּרִית מִילָה וּפִדְיוֹן הַבֵּן</strong><small>הַמִּצְוָה הָרִאשׁוֹנָה, הַיּוֹם הַשְּׁמִינִי, מִנְהֲגֵי הַבְּרִית וְהַכִּבּוּדִים, וּפִדְיוֹן הַבְּכוֹר אֵצֶל הַכֹּהֵן</small></span><em></em></a>
+<a class="qc" href="mishpacha-05.html" data-id="mishpacha-05" style="--a:#6d597a;--b:#355070"><b>5</b><span><strong>נִחוּם אֲבֵלִים וְעִלּוּי נְשָׁמָה</strong><small>בָּרוּךְ דַּיַּן הָאֱמֶת, אֵיךְ מְנַחֲמִים בְּבֵית הָאֲבֵלִים, קַדִּישׁ, צְדָקָה וּמַעֲשִׂים טוֹבִים לְעִלּוּי הַנְּשָׁמָה, וְיוֹם הַשָּׁנָה</small></span><em></em></a>
+<a class="qc" href="mishpacha-mk.html" data-id="mishpacha-mk" style="--a:#0ea5e9;--b:#10b981"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – כִּבּוּד הוֹרִים וּמִשְׁפָּחָה</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁל כִּבּוּד הוֹרִים, בְּרִית מִילָה, פִּדְיוֹן הַבֵּן וְנִחוּם אֲבֵלִים</small></span><em></em></a>
+<h2 id="tzniut">🌷 הִלְכוֹת צְנִיעוּת</h2>
+<a class="qc" href="tzniut-01.html" data-id="tzniut-01" style="--a:#2a6f97;--b:#fcefb4"><b>1</b><span><strong>עוֹלָמָהּ שֶׁל הַצְּנִיעוּת</strong><small>שׁוֹאֲפוֹת לִשְׁלֵמוּת, וּמְקַיְּמוֹת גַּם כְּשֶׁלֹּא מְבִינוֹת</small></span><em></em></a>
+<a class="qc" href="tzniut-02.html" data-id="tzniut-02" style="--a:#6a4c93;--b:#ffe5ec"><b>2</b><span><strong>פְּנִימִיּוּת וְכָבוֹד</strong><small>לָמָּה חָשׁוּב לְהִתְלַבֵּשׁ בִּצְנִיעוּת – בִּשְׁבִילֵנוּ, וְ״עִם אֱ־לֹהֶיךָ״</small></span><em></em></a>
+<a class="qc" href="tzniut-03.html" data-id="tzniut-03" style="--a:#2a9d8f;--b:#f4a261"><b>3</b><span><strong>כֹּחָהּ שֶׁל הִתְמוֹדְדוּת</strong><small>כָּל הִתְגַּבְּרוּת חֲשׁוּבָה, צַעַד אַחַר צַעַד – וְשִׂמְחָה לִהְיוֹת עַבְדֵי ה׳</small></span><em></em></a>
+<a class="qc" href="tzniut-04.html" data-id="tzniut-04" style="--a:#6d597a;--b:#eaac8b"><b>4</b><span><strong>לְבוּשׁ צָנוּעַ – חֲצָאִית, שַׁרְווּל וְצַוָּאר</strong><small>צְנִיעוּת הִיא לֹא רַק אֹרֶךְ: כִּסּוּי הָרַגְלַיִם, הַיָּדַיִם וְהַצַּוָּאר</small></span><em></em></a>
+<a class="qc" href="tzniut-05.html" data-id="tzniut-05" style="--a:#1d3557;--b:#f1faee"><b>5</b><span><strong>חֲצָאִית – וְלֹא מִכְנָסַיִם</strong><small>לֹא יִלְבַּשׁ, דַּת יְהוּדִית, לְבוּשׁ יִצּוּגִי וְזֶהוּת – וּמָה עוֹשִׂים בַּבַּיִת וּבַטִּיּוּל</small></span><em></em></a>
+<a class="qc" href="tzniut-06.html" data-id="tzniut-06" style="--a:#5e548e;--b:#e0b1cb"><b>6</b><span><strong>יֵצֶר הָעֲרָיוֹת – כֹּחַ גָּדוֹל מִמָּקוֹם קָדוֹשׁ</strong><small>לָמָּה חֲכָמִים לֹא בִּטְּלוּ אֶת הַיֵּצֶר, מָה תַּפְקִידוֹ, וְלָמָּה הוּא חָזָק כָּל כָּךְ</small></span><em></em></a>
+<a class="qc" href="tzniut-07.html" data-id="tzniut-07" style="--a:#355070;--b:#eaac8b"><b>7</b><span><strong>אִסּוּר נְגִיעָה – קְדֻשַּׁת הַמַּגָּע</strong><small>״לֹא תִקְרְבוּ״: מְקוֹר הָאִסּוּר, הַהֲלָכָה לְמַעֲשֶׂה, וְאֵיךְ שׁוֹמְרִים בְּלִי לְהַעֲלִיב</small></span><em></em></a>
+<a class="qc" href="tzniut-08.html" data-id="tzniut-08" style="--a:#355070;--b:#e9c46a"><b>8</b><span><strong>יִחוּד – דֶּלֶת פְּתוּחָה וְלֵב שָׁמוּר</strong><small>מָה זֶה יִחוּד, מָה מוֹנֵעַ אוֹתוֹ, וְאֵיךְ נִזְהָרוֹת בְּשִׁעוּר פְּרָטִי, בַּהַסָּעָה וְאֵצֶל הָרוֹפֵא</small></span><em></em></a>
+<a class="qc" href="tzniut-09.html" data-id="tzniut-09" style="--a:#2a9d8f;--b:#e9c46a"><b>9</b><span><strong>חֶבְרָה מְעֹרֶבֶת וּצְנִיעוּת בַּטִּיּוּל</strong><small>שִׂיחָה עִנְיָנִית, גְּבוּלוֹת בְּרוּרִים, וְטִיּוּל שֶׁשּׁוֹמֵר עָלֵינוּ</small></span><em></em></a>
+<a class="qc" href="tzniut-10.html" data-id="tzniut-10" style="--a:#355070;--b:#e9c46a"><b>10</b><span><strong>שְׁמִירַת הָעֵינַיִם – הִסְתַּכְּלוּת אֲסוּרָה</strong><small>גַּם בַּמָּסָךְ, גַּם לַבָּנוֹת: תּוֹכְנַת סִנּוּן, הֲסָטַת הַמַּבָּט וְקִרְבַת ה׳</small></span><em></em></a>
+<a class="qc" href="tzniut-11.html" data-id="tzniut-11" style="--a:#5e548e;--b:#f4a261"><b>11</b><span><strong>שִׁירַת נָשִׁים</strong><small>״קוֹל בְּאִשָּׁה עֶרְוָה״: מָה הַהֲלָכָה אוֹמֶרֶת לַבָּנוֹת, זְמִירוֹת שַׁבָּת וּצְנִיעוּת גַּם לַבָּנִים</small></span><em></em></a>
+<a class="qc" href="tzniut-12.html" data-id="tzniut-12" style="--a:#7b2d26;--b:#e5c07b"><b>12</b><span><strong>כִּסּוּי רֹאשׁ לְנָשִׁים</strong><small>דַּת מֹשֶׁה וְדַת יְהוּדִית, שְׁלֹשָׁה טְעָמִים, גֶּדֶר הַכִּסּוּי – וְכָבוֹד לְאִמָּא וּלְכָל אִשָּׁה שֶׁמִּשְׁתַּדֶּלֶת</small></span><em></em></a>
+<a class="qc" href="tzniut-mk.html" data-id="tzniut-mk" style="--a:#7c3aed;--b:#f59e0b"><b>🔑</b><span><strong>מוּשָּׂגִים וּלְשׁוֹן חֲכָמִים – הִלְכוֹת צְנִיעוּת</strong><small>מָה פֵּרוּשׁ הַמִּלִּים וְהַמּוּשָּׂגִים שֶׁפּוֹגְשִׁים בְּהִלְכוֹת צְנִיעוּת</small></span><em></em></a>
+  <h2 id="appendix">📎 נִסְפָּחִים</h2>
+  <a class="qc" href="appendix/taamim-nichnesu.html" style="--a:#0ea5e9;--b:#7b5cff"><b>💡</b><span><strong>טְעָמִים שֶׁנִּכְנְסוּ לַחִידוֹנִים</strong><small>530 טַעֲמֵי הַדִּין שֶׁבַּחִידוֹנִים, לְפִי נוֹשֵׂא – עִם הַשְּׁאֵלָה וְהַהֶסְבֵּר</small></span><em></em></a>
+  <a class="qc" href="appendix/taamim-nimchaku.html" style="--a:#94a3b8;--b:#64748b"><b>🗂️</b><span><strong>טְעָמִים שֶׁנִּמְחֲקוּ</strong><small>463 טְעָמִים שֶׁנִּכְתְּבוּ בַּסְּבָב הָרִאשׁוֹן וְלֹא נִכְנְסוּ לַחִידוֹנִים</small></span><em></em></a>
+  <div class="kol-toda-sign">📚 עוֹד חָמְרֵי לִמּוּד עַל הֲלָכָה – חִנָּם, בַּמַּאֲגָר הַקּוֹל הַחֲמִישִׁי:
+    <a href="https://www.kol-toda.co.il/halacha/">kol-toda.co.il/halacha</a><br>
+    הַמַּאֲגָר הַמָּלֵא: <a href="https://www.kol-toda.co.il/">kol-toda.co.il</a></div>
+</main>
+<script>
+var API_URL = "https://script.google.com/macros/s/AKfycbxnmfZcen-MXI1Af0a61_m2awo_WIz19wcbWnl_pgywOYpj2f7kgT9T08icGmRV8Oa7/exec";
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+// חיפוש: search.json (חידונים – כותרות, כרטיסים ושאלות) + catalog.json (פרקי "לומדים הלכה"). נטען רק בהקלדה הראשונה.
+(function () {
+  var box = document.getElementById("q"), res = document.getElementById("res"), data = null, loading = null;
+  function norm(s) {   // בלי ניקוד, בלי סימנים, ו/י לא נחשבות – כך ״תפילת״ = ״תְּפִלַּת״, ״מצוה״ = ״מִצְוָה״
+    return String(s || "").replace(/[֑-ׇ]/g, "").replace(/[״׳"'`.,:;!?()\-–־]/g, " ")
+      .replace(/[ךםןףץ]/g, function (c) { return "כמנפצ"["ךםןףץ".indexOf(c)]; }).replace(/[וי]/g, "").replace(/\s+/g, " ").trim();
+  }
+  function load() {
+    if (loading) return loading;
+    loading = Promise.all([
+      fetch("search.json").then(function (r) { return r.json(); }),
+      fetch("catalog.json").then(function (r) { return r.json(); }).catch(function () { return { items: [] }; })
+    ]).then(function (x) {
+      data = { q: x[0].quizzes.map(function (it) {
+                 return { it: it, head: norm(it.t + " " + it.s + " " + it.ser), w: it.w.map(function (w) { return [w, norm(w)]; }) }; }),
+               l: (x[1].items || []).filter(function (i) { return i.kind === "learn"; })
+                 .map(function (i) { return { it: i, n: norm(i.t + " " + i.text) }; }) };
+    });
+    return loading;
+  }
+  function has(s, words) { for (var i = 0; i < words.length; i++) if (s.indexOf(words[i]) < 0) return false; return true; }
+  function run() {
+    var raw = box.value.trim(), words = norm(raw).split(" ").filter(Boolean);
+    if (!words.length) { res.innerHTML = ""; return; }
+    load().then(function () {
+      var out = [];
+      data.q.forEach(function (d) {
+        var phrase = words.join(" ");
+        var hits = d.w.filter(function (w) { return has(w[1], words); });
+        var exact = hits.filter(function (w) { return w[1].indexOf(phrase) >= 0; });
+        var inHead = has(d.head, words);
+        if (!hits.length && !inHead) return;
+        out.push({ d: d, score: (inHead ? 100 : 0) + exact.length * 10 + hits.length, hit: (exact[0] || hits[0] || [""])[0] });
+      });
+      out.sort(function (a, b) { return b.score - a.score; });
+      var html = out.slice(0, 30).map(function (o) {
+        var it = o.d.it;
+        return '<a class="qc" href="' + esc(it.id) + '.html" style="--a:#7b5cff;--b:#ff9a3c"><b>' + esc(it.b) + '</b><span><strong>' + esc(it.t) + '</strong>'
+          + '<small>' + esc(it.ser) + '</small>' + (o.hit ? '<small class="hit">🔎 ' + esc(o.hit) + '</small>' : '') + '</span></a>';
+      }).join("");
+      var learn = data.l.filter(function (d) { return has(d.n, words); }).slice(0, 12);
+      if (learn.length) {
+        html += '<h3>📖 לוֹמְדִים הֲלָכָה – פְּרָקִים</h3>' + learn.map(function (d) {
+          return '<a class="qc" href="' + esc(d.it.u.replace(/^https?:\/\/[^\/]+\/halacha-quiz\//, "")) + '" style="--a:#14b8a6;--b:#7b5cff"><b>📖</b><span><strong>'
+            + esc(d.it.t.replace(/^לומדים הלכה לילדים – /, "")) + '</strong><small>' + (d.it.n || "") + ' כַּרְטִיסֵי לִמּוּד</small></span></a>';
+        }).join("");
+      }
+      res.innerHTML = html || '<div class="none">לֹא נִמְצָא. נַסּוּ מִלָּה אַחֶרֶת 🙂</div>';
+    });
+  }
+  var t;
+  box.addEventListener("input", function () { clearTimeout(t); t = setTimeout(run, 180); });
+  box.addEventListener("focus", load, { once: true });
+})();
+(function () {
+  var me = null;
+  try { me = JSON.parse(localStorage.getItem("hq-me") || "null"); } catch (e) {}
+  var el = document.getElementById("pts");
+  if (!me || !me.name) return;
+  el.innerHTML = "⭐ <a href=\"profile.html\">" + esc(me.name) + "</a>";   // שם לחיץ לפרופיל - מהרגע שהוזן שם, בכל חזרה לדף הבית
+  if (!API_URL) return;
+  Promise.all([
+    fetch(API_URL + "?action=me&name=" + encodeURIComponent(me.name) + "&cls=" + encodeURIComponent(me.cls || "") + "&school=" + encodeURIComponent(me.school || "")).then(function (r) { return r.json(); }),
+    fetch("progress.json").then(function (r) { return r.json(); })
+  ]).then(function (res) {
+    var d = res[0], p = res[1];
+    if (!d || !d.ok) return;
+    var learned = {};
+    Object.keys(d.games || {}).forEach(function (qid) { (p.halachot[qid] || []).forEach(function (h) { learned[h] = 1; }); });
+    el.innerHTML = "⭐ <a href=\"profile.html\">" + esc(me.name) + "</a>, צָבַרְתָּ " + d.points + " נְקֻדּוֹת · 📜 "
+      + Object.keys(learned).length + " מִתּוֹךְ " + p.total + " הֲלָכוֹת לָמַדְתָּ";
+    Array.prototype.forEach.call(document.querySelectorAll(".qc"), function (a) {
+      var s = d.games[a.dataset.id];
+      if (s != null) a.querySelector("em").textContent = "✅ " + s;
+    });
+  }).catch(function () {});
+})();
+</script>
+<script>
+/* כרטיס לכל נושא בראש דף חידונים (15.11.2026, בקשת המשתמש – "כמו בקטלוג המידות").
+   קוד משותף: build.py (index_template.html) ו-make_tanach_site.py משבצים אותו בסוף הדף (__TOPIC_CARDS__).
+   קורא את הדף עצמו: כל <h2> שאחריו קישורי חידון (a.qc / a.card) הוא נושא. כותרות "🌱 מִדּוֹת טוֹבוֹת – ..." מתקפלות
+   לכרטיס אחד שמוביל ל-/midot/. ההתקדמות: hq-lv-<id> (מקומי) או ✅ שהשרת כתב ב-em של הכרטיס. */
+(function () {
+  var PAL = [["#f4a261", "#e76f51"], ["#2a9d8f", "#264653"], ["#7b5cff", "#c86dd7"], ["#3a86ff", "#1d4ed8"], ["#ef476f", "#b5179e"],
+    ["#06d6a0", "#118ab2"], ["#ff9f1c", "#e85d04"], ["#8338ec", "#3a0ca3"], ["#43aa8b", "#277da1"], ["#d62828", "#9d0208"],
+    ["#f9c74f", "#f3722c"], ["#4cc9f0", "#4361ee"], ["#90be6d", "#2d6a4f"], ["#b5838d", "#6d597a"]];
+  var MIDOT = /^🌱/;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function quizLinks(h) {
+    var out = [], n = h.nextElementSibling;
+    while (n && n.tagName !== "H2") {
+      if (n.tagName === "A" && /(^|\s)(qc|card)(\s|$)/.test(n.className)) out.push(n);
+      n = n.nextElementSibling;
+    }
+    return out;
+  }
+  function idOf(a) { return a.getAttribute("data-id") || (a.getAttribute("href") || "").split("/").pop().replace(/\.html$/, ""); }
+  function me() { try { return JSON.parse(localStorage.getItem("hq-me") || "null"); } catch (e) { return null; } }
+  function done(a) {
+    var em = a.querySelector("em");
+    if (em && /✅/.test(em.textContent)) return true;
+    if (a.classList.contains("done")) return true;
+    try {
+      var o = JSON.parse(localStorage.getItem("hq-lv-" + idOf(a)) || "null"), m = me();
+      return !!(o && o.r && (!m || o.who === [m.name, m.cls, m.school].join("|")));
+    } catch (e) { return false; }
+  }
+  var topics = [], midot = null, k = 0;
+  Array.prototype.forEach.call(document.querySelectorAll("h2"), function (h) {
+    if (h.id === "appendix") return;
+    var links = quizLinks(h);
+    if (!links.length) return;
+    var txt = h.textContent.trim(), sp = txt.indexOf(" ");
+    if (MIDOT.test(txt)) {
+      if (!midot) { midot = { first: h, icon: "🌱", name: "מִדּוֹת טוֹבוֹת", links: [], href: "../midot/", n: 0 }; topics.push(midot); }
+      midot.links = midot.links.concat(links); midot.n++;
+      return;
+    }
+    if (!h.id) h.id = "nose-" + (++k);
+    var icon = sp > 0 && !/[א-ת]/.test(txt.slice(0, sp)) ? txt.slice(0, sp) : "📘";
+    topics.push({ first: h, icon: icon, name: icon === "📘" ? txt : txt.slice(sp + 1), links: links, href: "#" + h.id });
+  });
+  if (topics.length < 3) return;
+  var first = topics[0].first, anchor = first.parentNode && /(^|\s)grid(\s|$)/.test(first.parentNode.className) ? first.parentNode : first;
+  var css = document.createElement("style");
+  css.textContent = ".tcards{margin:10px 0 22px;clear:both}.tcards h2.tch{margin:4px 0 4px;font-size:1.6em;text-align:right}" +
+    ".tcards .tcs{margin:0 0 12px;opacity:.75;font-size:1em}" +
+    ".tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}" +
+    ".tcard{position:relative;display:flex;flex-direction:column;text-decoration:none;color:#fff;border-radius:22px;padding:14px 14px 12px;min-height:170px;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.14);transition:transform .2s,box-shadow .2s;text-align:right}" +
+    ".tcard:hover{transform:translateY(-4px) rotate(-.5deg);box-shadow:0 14px 28px rgba(0,0,0,.2)}" +
+    ".tcard:before{content:'';position:absolute;inset:auto -30px -40px auto;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.16)}" +
+    ".tcard .ti{font-size:42px;line-height:1;filter:drop-shadow(0 3px 4px rgba(0,0,0,.2))}" +
+    ".tcard b{font-size:1.2em;margin-top:6px;text-shadow:0 1px 3px rgba(0,0,0,.25);line-height:1.3}" +
+    ".tcard .tn{display:inline-block;align-self:flex-start;background:rgba(255,255,255,.25);border-radius:999px;padding:2px 10px;font-weight:800;font-size:.85em;margin:6px 0}" +
+    ".tcard small{font-size:.85em;opacity:.95;line-height:1.35;text-shadow:0 1px 2px rgba(0,0,0,.2)}" +
+    ".tcard .tp{margin-top:auto;padding-top:10px;display:flex;align-items:center;gap:8px;font-weight:800;font-size:.85em}" +
+    ".tcard .tp i{flex:1;height:8px;border-radius:6px;background:rgba(255,255,255,.3);overflow:hidden;display:block}" +
+    ".tcard .tp i u{display:block;height:100%;background:#fff;text-decoration:none}" +
+    ".tcard.fresh .ti{animation:tbob 2.4s ease-in-out infinite}@keyframes tbob{50%{transform:translateY(-5px)}}" +
+    "@media (max-width:480px){.tgrid{grid-template-columns:1fr 1fr;gap:10px}.tcard{min-height:150px;padding:12px 10px 10px}.tcard .ti{font-size:34px}.tcard b{font-size:1.05em}}" +
+    "@media (prefers-reduced-motion:reduce){.tcard.fresh .ti{animation:none}}" +
+    /* body.big (18.11.2026, חידוני מלכים – בקשת המשתמש): כרטיסים גדולים עם תמונה, ראשונים בדף. התמונות: #tpics img, לפי סדר הנושאים */
+    "body.big .tcards{max-width:1100px;margin:14px auto 26px}body.big .tcards h2.tch{text-align:center;border:0;font-size:1.8em}body.big .tcards .tcs{text-align:center}" +
+    "body.big .tgrid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}" +
+    "body.big .tcard{min-height:310px;padding:0 0 14px;border-radius:26px}body.big .tcard>*{margin-left:16px;margin-right:16px}" +
+    "body.big .tcard img.tph{margin:0;width:100%;height:165px;object-fit:cover;display:block;transition:transform .35s}" +
+    "body.big .tcard:hover{transform:translateY(-6px) scale(1.03)}body.big .tcard:active{transform:scale(.97)}body.big .tcard:hover img.tph{transform:scale(1.07)}" +
+    "body.big .tcard .ti{font-size:58px;margin-top:-36px;position:relative;align-self:flex-start}body.big .tcard b{font-size:1.4em}body.big .tcard small{font-size:.95em}" +
+    "@media (max-width:480px){body.big .tgrid{grid-template-columns:1fr;gap:14px}body.big .tcard{min-height:0;padding:0 0 12px}" +
+    "body.big .tcard img.tph{height:150px}body.big .tcard .ti{font-size:50px;margin-top:-32px}body.big .tcard b{font-size:1.3em}}";
+  var PICS = Array.prototype.map.call(document.querySelectorAll("#tpics img"), function (m) { return m.getAttribute("src"); });
+  document.head.appendChild(css);
+  var box = document.createElement("section");
+  box.className = "tcards";
+  box.innerHTML = '<h2 class="tch">🗺️ בּוֹחֲרִים נוֹשֵׂא</h2><p class="tcs">כַּרְטִיס לְכָל נוֹשֵׂא – לוֹחֲצִים וּמַגִּיעִים יָשָׁר לַחִידוֹנִים שֶׁלּוֹ</p><div class="tgrid"></div>';
+  anchor.parentNode.insertBefore(box, anchor);
+  var grid = box.querySelector(".tgrid");
+  function sub(t) {
+    if (t.n) return t.n + " מִדּוֹת – חִידוֹנִים, סְפָרִים וְעוֹלָמוֹת מִשְׂחָק";
+    return t.links.slice(0, 3).map(function (a) { var s = a.querySelector("strong") || a.querySelector("b"); return (s ? s.textContent : a.textContent).replace(/^\s*\d+\.\s*/, "").trim(); }).join(" · ");
+  }
+  function draw() {
+    grid.innerHTML = topics.map(function (t, i) {
+      var c = PAL[i % PAL.length], T = t.links.length, n = t.links.filter(done).length, p = Math.round(100 * n / T);
+      return '<a class="tcard' + (n ? "" : " fresh") + '" href="' + t.href + '" style="background:linear-gradient(145deg,' + c[0] + "," + c[1] + ')">' +
+        (PICS[i] ? '<img class="tph" src="' + PICS[i] + '" alt="">' : "") + '<span class="ti">' + t.icon + "</span><b>" + esc(t.name) + '</b><span class="tn">' + T + " חִידוֹנִים</span><small>" + esc(sub(t)) + "</small>" +
+        '<span class="tp"><i><u style="width:' + p + '%"></u></i>' + (n ? n + "/" + T + (n === T ? " 🏆" : "") : "✨ לְהַתְחִיל") + "</span></a>";
+    }).join("");
+  }
+  draw();
+  [1500, 4000, 9000].forEach(function (ms) { setTimeout(draw, ms); });   // אחרי שהשרת מסמן ✅ בכרטיסי החידונים
+})();
+</script>
+</body>
+</html>
