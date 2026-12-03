@@ -832,8 +832,8 @@ function soundGrand() {
 /* הַקְרָאַת מִשְׁפַּט הָעִדּוּד בְּקוֹל גֶּבֶר מֻקְלָט (Gemini TTS), לֹא רַק בְּכְתַב.
    מַסְלוּלִים כְּתוּבִים כְּמִלּוֹת מֵחָרֹזֶת מְפֹרָשׁוֹת (לֹא מֻרְכָּבוֹת בְּ-JS) - kol/offload.py מַעֲבִיר כָּל mp3 לְאַחְסוֹן
    חִיצוֹנִי וּמַחֲלִיף מַמָּשׁ מַשְׁמָעֻיּוֹת כָּאֵלֶּה בַּדַּף; מַסְלוּל שֶׁנִּבְנֶה דִּינָמִית לֹא יִמָּצֵא וְלֹא יֻחְלַף. */
-var FB_AUDIO = ["", "audio/fb1.mp3", "audio/fb2.mp3", "audio/fb3.mp3", "audio/fb4.mp3", "audio/fb5.mp3",
-  "audio/fb6.mp3", "audio/fb7.mp3", "audio/fb8.mp3", "audio/fb9.mp3", "audio/fb10.mp3"];
+var FB_AUDIO = ["", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb1.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb2.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb3.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb4.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb5.mp3",
+  "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb6.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb7.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb8.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb9.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb10.mp3"];
 var fbAudio = null;
 function speakFb(lvl, src) {   // src: הקלטה של מחמאה מסוימת (שלב 10+, audio/fb10_N.mp3)
   if (!lvl) return;
@@ -862,7 +862,7 @@ var FB_OK = ["", "נָכוֹן ✓", "הִצְלַחְתָּ! ✓", "מְצֻי�
 // רָמָה 10 וּמַעְלָה (S.answered>=10, לֹא רֶצֶף – בְּחִידוֹן אָרֹךְ זֶה קוֹרֶה עֲשָׂרוֹת פְּעָמִים): מַחְמָאָה
 // אַחֶרֶת בְּכָל פַּעַם (draw בְּלִי חֲזָרוֹת), לֹא אוֹתָהּ מִלָּה קְבוּעָה לְכָל אֹרֶךְ הַחִידוֹן
 // כְּתוֹבוֹת מְפֹרָשׁוֹת (לֹא מְחֻבָּרוֹת בְּזְמַן רִיצָה) – kol/offload.py מַחְלִיף אוֹתָן לְכְתוֹבֶת kol-toda-files בְּעֵת הַפִּרְסוּם
-var FB_AUDIO_10 = ["audio/fb10_1.mp3", "audio/fb10_2.mp3", "audio/fb10_3.mp3", "audio/fb10_4.mp3", "audio/fb10_5.mp3", "audio/fb10_6.mp3", "audio/fb10_7.mp3"];
+var FB_AUDIO_10 = ["https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb10_1.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb10_2.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb10_3.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb10_4.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb10_5.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb10_6.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/fb10_7.mp3"];
 var FB_OK_10 = ["אַשְׁרֶיךָ, {n}! 🌍 כָּל הֲלָכָה שֶׁלָּמַדְתָּ מְקָרֶבֶת אוֹתְךָ לְהַשֵּׁם",
   "אֵין עָלֶיךָ, {n}! 👑 אַתָּה מַמָּשׁ בֶּן־בַּיִת בַּהֲלָכוֹת הָאֵלֶּה",
   "כֹּחַ גָּדוֹל, {n}! 🔥 הָרֶצֶף שֶׁלְּךָ מַרְשִׁים מְאוֹד",
@@ -2186,8 +2186,8 @@ function torahWin(then) {
   climbDraw(true);
   $("twName").textContent = S.real ? "כָּל הַכָּבוֹד, " + S.name + "! 🌟" : "כָּל הַכָּבוֹד! 🌟";
   $("torahWin").classList.add("on");
-  var tw = null;   // הַקְרָאָה בְּקוֹל (audio/torah.mp3 – tts_feedback.py, Gemini): "וַיֵּרֶד הַשֵּׁם עַל הַר סִינַי…"
-  try { if (fbAudio) fbAudio.pause(); tw = new Audio("audio/torah.mp3"); if (!voiceOff()) setTimeout(function () { tw.play().catch(function () {}); }, 500); } catch (e) {}
+  var tw = null;   // הַקְרָאָה בְּקוֹל (https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/torah.mp3 – tts_feedback.py, Gemini): "וַיֵּרֶד הַשֵּׁם עַל הַר סִינַי…"
+  try { if (fbAudio) fbAudio.pause(); tw = new Audio("https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/torah.mp3"); if (!voiceOff()) setTimeout(function () { tw.play().catch(function () {}); }, 500); } catch (e) {}
   $("twGo").onclick = function () { try { if (tw) tw.pause(); } catch (e) {} $("torahWin").classList.remove("on"); then(); };
 }
 /* ---------- סיום ---------- */
@@ -2259,7 +2259,7 @@ function loadBoards() {
    הַמּוֹנֶה מְשֻׁתָּף לְכָל חִידוֹנֵי הַמִּדּוֹת (localStorage: midot-mentor). מוּזְרָק בְּ-build.py מִתּוֹךְ mentor/mentor.js. */
 var MENTOR = [{"n": "הַתִּינוֹק", "e": "👶", "t": "גּוּ גָּה! כָּל הַכָּבוֹד! אֲנִי עוֹד תִּינוֹק קָטָן, אֲבָל אִם תְּסַיֵּם חִידוֹן – אֶגְדַּל!"}, {"n": "הַיֶּלֶד", "e": "🧒", "t": "וָאוּ! סִיַּמְתָּ חִידוֹן שָׁלֵם, וְגָדַלְתִּי! עַכְשָׁו אֲנִי כְּבָר יֶלֶד!"}, {"n": "הַבָּחוּר", "e": "🧑", "t": "יִשַּׁר כֹּחַ! בִּזְכוּתְךָ גָּדַלְתִּי, וְעַכְשָׁו אֲנִי כְּבָר בָּחוּר יְשִׁיבָה!"}, {"n": "הָאִישׁ", "e": "👨", "t": "כָּל הַכָּבוֹד! גָּדַלְתִּי וְנַעֲשֵׂיתִי אִישׁ. וְגַם אַתָּה גָּדֵל בַּמִּדּוֹת הַטּוֹבוֹת!"}, {"n": "הַמּוֹרֶה", "e": "👨‍🏫", "t": "שָׁלוֹם, תַּלְמִיד יָקָר! עַכְשָׁו אֲנִי כְּבָר הַמּוֹרֶה שֶׁלְּךָ, וַאֲנִי גֵּאֶה בְּךָ מְאֹד!"}, {"n": "הָרַב", "e": "📜", "t": "אַשְׁרֶיךָ! אֲנִי כְּבָר רַב, וַאֲנִי שָׂמֵחַ מְאֹד בַּמִּדּוֹת הַטּוֹבוֹת שֶׁלְּךָ!"}, {"n": "הָאַדְמוֹ״ר", "e": "👑", "t": "אַשְׁרֶיךָ, יֶלֶד יָקָר! אֲנִי מְבָרֵךְ אוֹתְךָ שֶׁתִּזְכֶּה לְמִדּוֹת טוֹבוֹת כָּל יָמֶיךָ!"}];
 var MENTOR_IMG = ["https://yudataub.github.io/kol-toda-halacha/halacha-quiz/img/mentor-1.webp", "https://yudataub.github.io/kol-toda-halacha/halacha-quiz/img/mentor-2.webp", "https://yudataub.github.io/kol-toda-halacha/halacha-quiz/img/mentor-3.webp", "https://yudataub.github.io/kol-toda-halacha/halacha-quiz/img/mentor-4.webp", "https://yudataub.github.io/kol-toda-halacha/halacha-quiz/img/mentor-5.webp", "https://yudataub.github.io/kol-toda-halacha/halacha-quiz/img/mentor-6.webp", "https://yudataub.github.io/kol-toda-halacha/halacha-quiz/img/mentor-7.webp"];
-var MENTOR_AUD = ["audio/mentor-1.mp3", "audio/mentor-2.mp3", "audio/mentor-3.mp3", "audio/mentor-4.mp3", "audio/mentor-5.mp3", "audio/mentor-6.mp3", "audio/mentor-7.mp3"];
+var MENTOR_AUD = ["https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/mentor-1.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/mentor-2.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/mentor-3.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/mentor-4.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/mentor-5.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/mentor-6.mp3", "https://yudataub.github.io/kol-toda-files/halacha-quiz/audio/mentor-7.mp3"];
 function mentorCount() { try { return parseInt(localStorage.getItem("midot-mentor") || "0", 10) || 0; } catch (e) { return 0; } }
 function mentorStage() { return Math.min(mentorCount(), MENTOR.length - 1); }
 (function () {
