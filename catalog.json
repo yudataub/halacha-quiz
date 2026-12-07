@@ -5392,6 +5392,16 @@
 },
 {
 "kind": "quiz",
+"series": "chanukashana",
+"id": "chanukashana-11",
+"t": "חידון הלכה בשלוש רמות – מי שאוהב – מהדר",
+"text": "מי שאוהב – מהדר ההודיה מביאה אהבה, והאהבה מביאה הידור: למה רק בחנוכה יש ׳מהדרין׳, ואיך מהדרים במצוות כל השנה",
+"u": "https://www.kol-toda.co.il/halacha-quiz/chanukashana-11.html",
+"im": "https://www.kol-toda.co.il/kol-toda-halacha/halacha-quiz/img/chanukashana-11-a1.webp",
+"src": "מחנוכה לכל השנה · מישיעורי הרב יהודה טאוב"
+},
+{
+"kind": "quiz",
 "series": "hakarat",
 "id": "hakarat-01",
 "t": "חידון הלכה בשלוש רמות – תודה שמרגישים",
